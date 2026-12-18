@@ -6,6 +6,14 @@ A full-stack hotel management application built with Java, Spring Boot, Angular,
 
 This project demonstrates full-stack application development using a Java and Spring Boot backend with an Angular frontend. The application includes reservation-related functionality, REST-based communication, database persistence, localization features, time-zone handling, and containerization.
 
+## Project Background
+
+This project is a modified version of an academic assignment originally completed as part of my Bachelor of Science in Software Engineering program at Western Governors University (WGU).
+
+The application has been adapted for portfolio purposes to demonstrate my technical skills, understanding of full-stack architecture, and ability to work with, modify, and maintain an existing codebase.
+
+This project is not presented as an entirely original application developed from scratch.
+
 ## Technologies
 
 - Java 17
@@ -106,4 +114,8 @@ AI-assisted development tools were used as part of the problem-solving and debug
 
 ## Repository Notice
 
-This repository is maintained privately for portfolio and interview-review purposes.
+This repository contains a modified academic assignment from Western Governors University and is maintained privately for portfolio, professional development, and interview-review purposes.
+
+The project is intended to demonstrate my software engineering knowledge, technical abilities, and experience working with an existing application.
+
+It is not intended for distribution or use as a solution to any academic assignment.
